@@ -1,0 +1,182 @@
+[STEP 1] Converting PDF pages to images (200 dpi)...
+         54 pages loaded.
+
+[STEP 2] Extracting via Claude Vision (54 pages)...
+
+  Page  1/54 ... schedule=—          extracted=  0 saved=  0
+  Page  2/54 ... schedule=—          extracted=  0 saved=  0
+  Page  3/54 ... schedule=II (A)     extracted=  1 saved=  1
+  Page  4/54 ... schedule=III        extracted=  3 saved=  3
+  Page  5/54 ... schedule=Annexure-A extracted=  4 saved=  4
+  Page  6/54 ... schedule=Annexure-A extracted=  4 saved=  4
+  Page  7/54 ... schedule=III (A)    extracted=  5 saved=  5
+  Page  8/54 ... schedule=Annexure-A extracted=  2 saved=  2
+  Page  9/54 ... schedule=IV         extracted=  1 saved=  1
+  Page 10/54 ... schedule=V          extracted=  1 saved=  1
+  Page 11/54 ... schedule=VII        extracted=  3 saved=  3
+  Page 12/54 ... schedule=XIII       extracted=  5 saved=  5
+  Page 13/54 ... schedule=XV         extracted=  6 saved=  6
+  Page 14/54 ... schedule=XVI        extracted=  3 saved=  3
+  Page 15/54 ... schedule=XX         extracted=  1 saved=  1
+  Page 16/54 ... schedule=—          extracted=  0 saved=  0
+  Page 17/54 ... schedule=—          extracted=  0 saved=  0
+  Page 18/54 ... schedule=—          extracted=  0 saved=  0
+  Page 19/54 ... schedule=—          extracted=  0 saved=  0
+  Page 20/54 ... schedule=—          extracted=  0 saved=  0
+  Page 21/54 ... schedule=II         extracted=  5 saved=  5
+  Page 22/54 ... schedule=II         extracted=  6 saved=  6
+  Page 23/54 ... schedule=II (A)     extracted=  7 saved=  7
+  Page 24/54 ... schedule=III        extracted=  3 saved=  3
+  Page 25/54 ... schedule=Annexure-B extracted=  3 saved=  3
+  Page 26/54 ... 
+  [JSON parse error] page 26: Expecting value: line 1 column 1 (char 0)
+FAILED
+  Page 27/54 ... schedule=Annexure – B extracted=  7 saved=  7
+  Page 28/54 ... 
+  [JSON parse error] page 28: Expecting value: line 1 column 1 (char 0)
+FAILED
+  Page 29/54 ... 
+  [JSON parse error] page 29: Expecting value: line 1 column 1 (char 0)
+FAILED
+  Page 30/54 ... schedule=Annexure-B extracted=  7 saved=  7
+  Page 31/54 ... schedule=B          extracted=  6 saved=  6
+  Page 32/54 ... schedule=Annexure B extracted=  6 saved=  6
+  Page 33/54 ... schedule=Annexure-B extracted=  4 saved=  4
+  Page 34/54 ... schedule=III (A)    extracted=  7 saved=  7
+  Page 35/54 ... schedule=IV         extracted=  5 saved=  5
+  Page 36/54 ... schedule=V          extracted=  3 saved=  3
+  Page 37/54 ... schedule=VI         extracted=  6 saved=  6
+  Page 38/54 ... schedule=VII        extracted= 11 saved= 11
+  Page 39/54 ... schedule=VIII       extracted=  3 saved=  3
+  Page 40/54 ... schedule=IX         extracted=  2 saved=  2
+  Page 41/54 ... schedule=X          extracted=  7 saved=  7
+  Page 42/54 ... schedule=XI         extracted=  3 saved=  3
+  Page 43/54 ... schedule=XII        extracted=  7 saved=  7
+  Page 44/54 ... schedule=XIII       extracted=  6 saved=  6
+  Page 45/54 ... schedule=XIV        extracted=  5 saved=  5
+  Page 46/54 ... schedule=XV         extracted=  6 saved=  6
+  Page 47/54 ... schedule=XVI        extracted=  5 saved=  5
+  Page 48/54 ... 
+  [JSON parse error] page 48: Expecting value: line 76 column 132 (char 4051)
+FAILED
+  Page 49/54 ... schedule=Annexure B extracted=  6 saved=  6
+  Page 50/54 ... schedule=XVIII      extracted=  3 saved=  3
+  Page 51/54 ... schedule=XIX        extracted=  5 saved=  5
+  Page 52/54 ... schedule=XX         extracted=  6 saved=  6
+  Page 53/54 ... schedule=—          extracted=  0 saved=  0
+  Page 54/54 ... schedule=—          extracted=  0 saved=  0
+
+[DONE]
+  Schedules : 24
+  Items     : 189
+  Limits    : 401
+
+========================================================================================================================
+  SAMPLE DATA VERIFICATION
+========================================================================================================================
+
+  SCHEDULE_ID               NUMBER   PAGE   TITLE
+  --------------------------------------------------------------------------------
+  SCH_II__A                 II (A)       3  Schedule - II (A) Administrative Powers  [8 items]
+  SCH_III                   III          4  Power to purchase (Common to all Campuses/Departments)  [6 items]
+  SCH_Annexure_A            Annexure-A     5  Annexure – A to the Notification No: NFSU/10thBoG Resolution-7(A)/2025/130 dated 16/5/2025  [10 items]
+  SCH_III__A                III (A)      7  Powers to recommend purchase/procurement for various Authorities/Committees — Applicable to all Campuses/Centers/Academies/HQ  [12 items]
+  SCH_IV                    IV           9  Library Expenses  [6 items]
+  SCH_V                     V           10  Administrative and Financial Powers (Training and International Relations)  [4 items]
+  SCH_VII                   VII         11  Administrative Approval/Financial Sanction of Students Services  [14 items]
+  SCH_XIII                  XIII        12  Powers for contingent and Misc., Expenditure not mentioned in any of the schedules  [11 items]
+  SCH_XV                    XV          13  Approval and signing of MoU/MoA  [12 items]
+  SCH_XVI                   XVI         14  Signing of Purchase order/Work order/Contract/AMC etc. other than project where PI will sign  [8 items]
+  SCH_XX                    XX          15  Power relating to acceptance of Resignation, Grant of NOC, Condoning Notice Period etc.  [7 items]
+  SCH_II                    II          21  Powers to Appoint Regular/Contractual/Temporary/Re-employment/Deputation/Honorary etc.  [11 items]
+  SCH_Annexure_B            Annexure-B    25  Annexure – B to the Notification No: NFSU/10thBoG Resolution-7(A)/2025/130 dated 16/5/2025  [26 items]
+  SCH_Annexure___B          Annexure – B    27  Annexure – B to the Notification No: NFSU/10thBoG Resolution-7(A)/2025/130 dated 16/5/2025  [7 items]
+  SCH_B                     B           31  Annexure – B to the Notification No: NFSU/10thBoG Resolution-7(A)/2025/130 dated 16/5/2025  [6 items]
+  SCH_VI                    VI          37  Research, Consultancy and Projects  [6 items]
+  SCH_VIII                  VIII        39  Power relating to refund to the Students  [3 items]
+  SCH_IX                    IX          40  Power relating to reimbursement of Medical Expenses  [2 items]
+  SCH_X                     X           41  Schedule – X: Power for Payment of bills  [7 items]
+  SCH_XI                    XI          42  Power to release of EMD/Tender Fee/PBG  [3 items]
+  SCH_XII                   XII         43  Power to Grant pay Increments, Gratuity to Regular Employee including payment of advance increments  [7 items]
+  SCH_XIV                   XIV         45  Powers to Re-appropriate Recurring Funds (other than Salary & Capital)  [5 items]
+  SCH_XVIII                 XVIII       50  Power to issue Advertisement for regular Appointments  [3 items]
+  SCH_XIX                   XIX         51  Approval for official Tour/Academic Visits within India and Approval for official/Private Tour/Academic Visits outside India  [5 items]
+
+  FIRST 5 DELEGATION ROWS WITH AUTHORITY LIMITS:
+  ----------------------------------------------------------------------------------------------------
+
+  [SCH_Annexure_A] Sr.10(b)  (a) Renewal of software licenses for academic Purposes (including AMCs) (b) Rene
+      Campus Director (For respective Campus) | Full Power for A and B Both
+      Executive Registrar (For HQ)   | Full power for (B) only
+      Vice Chancellor                | Full
+
+  [SCH_Annexure_A] Sr.19 B  Expenses on convocation
+      Executive Registrar (For HQ)   | Rs 2 Crores  => Rs 20,000,000
+      Vice Chancellor                | Full
+
+  [SCH_Annexure_A] Sr.24  To sanction hiring of furniture and other materials.
+      Campus Director (For respective Campus) | Up to ₹ 5 lakhs per occasion  => Rs 500,000
+      Executive Registrar (For HQ)   | Up to ₹ 5 lakhs per occasion  => Rs 500,000
+      Vice Chancellor                | full
+
+  [SCH_Annexure_A] Sr.38  Power to approve of conduct of administrative development program for group A & 
+      Campus Director (For respective Campus) | Full powers for to limit Upto ₹ 10 lakh p.a.  => Rs 1,000,000
+      Executive Registrar (For HQ)   | Full powers Up to ₹ 5 Lakhs p.a.  => Rs 500,000
+      Vice Chancellor                | full
+
+  [SCH_Annexure_A] Sr.6  Printing of All kind of materials. This will also include binding.
+      Campus Director (For respective Campus) | Up to Rs 2.5 lakhs [strikethrough: 2.5] 5 Lakhs on each occasion maximum 50 lacs p.a.  => Rs 250,000
+      Deans/ HoA                     | Up to ₹ 2 Lacs p.a.  => Rs 200,000
+      Executive Registrar (For HQ)   | Up to 2.5 Lakhs on each occasion maximum ₹ 10 lakhs p.a.  => Rs 1,000,000
+      Head of Centre or CoE          | Up to ₹ 1 lacs p.a.  => Rs 100,000
+
+========================================================================================================================
+  AUTHORITY TYPES FOUND
+  ------------------------------------------------------------
+  Campus Director (For respective Campus)   78 entries  (33 with amounts  max=Rs 10,000,000)
+  Executive Registrar (For HQ)          57 entries  (24 with amounts  max=Rs 20,000,000)
+  Vice Chancellor                       49 entries  (2 with amounts  max=Rs 1,000,000)
+  Executive Registrar                   13 entries  (2 with amounts  max=Rs 1,000,000)
+  Campus Director for respective Campus   13 entries  (0 with amounts)
+  Campus Director                       13 entries  (5 with amounts  max=Rs 1,000,000)
+  Extent of Delegation                  12 entries  (12 with amounts  max=Rs 10,000,000)
+  Remarks/Conditions                    11 entries  (0 with amounts)
+  Officers to authorize sign            10 entries  (0 with amounts)
+  Deans/HoA                              9 entries  (7 with amounts  max=Rs 500,000)
+  Remarks                                8 entries  (2 with amounts  max=Rs 1,000,000)
+  Head of Centre or CoE                  8 entries  (7 with amounts  max=Rs 500,000)
+  Professor/Associate Professors/Assistant Professor and other Academic Staff    7 entries  (0 with amounts)
+  Group A officers and equivalents       7 entries  (0 with amounts)
+  Executive Registrar for HQ             7 entries  (0 with amounts)
+  Deans                                  7 entries  (5 with amounts  max=Rs 100,000)
+  Staff Below Group A other than teaching staff    6 entries  (0 with amounts)
+  Professor/Associate Professor/Assistant professor/TRA/Contractual Teachers    6 entries  (0 with amounts)
+  Insertion/Deletion/Substitution        6 entries  (5 with amounts  max=Rs 250,000)
+  Group A Officer and equivalent         6 entries  (0 with amounts)
+  Authority to approve the proposal      6 entries  (0 with amounts)
+  All Employees other than Group A officer and equivalents    6 entries  (0 with amounts)
+  All Deans and equivalents within Campus    6 entries  (0 with amounts)
+  Librarian                              5 entries  (5 with amounts  max=Rs 500,000)
+  Campus Directors and other Statutory officers as provided in Clause 20 (a),(b),(c)(d) and (e) of the NFSU Act 32 of 2020    5 entries  (0 with amounts)
+  Director (Training)                    4 entries  (0 with amounts)
+  Dean                                   4 entries  (4 with amounts  max=Rs 50,000)
+  All University officers as defined in Section 20 of NFSU Act (except Dean of School)    4 entries  (0 with amounts)
+  Director, Research & Consultancy       3 entries  (0 with amounts)
+  Substituted Limit                      2 entries  (2 with amounts  max=Rs 7,500,000)
+  Power of Vice Chancellor               2 entries  (0 with amounts)
+  Power of VC                            2 entries  (0 with amounts)
+  Original Limit                         2 entries  (2 with amounts  max=Rs 7,500,000)
+  Joint Registrar/Deputy Registrar & Equivalent    2 entries  (0 with amounts)
+  Joint Registrar / Deputy Directors / Deputy Registrar    2 entries  (2 with amounts  max=Rs 10,000)
+  Director (Academics, Research & Consultancy)    2 entries  (0 with amounts)
+  Deans/ HoA                             2 entries  (2 with amounts  max=Rs 200,000)
+  Dean/Head of the Centre                2 entries  (0 with amounts)
+  Dean / HoAC (Head of Academic Centre)    2 entries  (2 with amounts  max=Rs 200,000)
+  Registrar                              1 entries  (1 with amounts  max=Rs 500,000)
+  Power of the Vice Chancellor           1 entries  (0 with amounts)
+  Dean(s)                                1 entries  (0 with amounts)
+  Composition/Constitution               1 entries  (0 with amounts)
+  As per policy prescribed               1 entries  (0 with amounts)
+========================================================================================================================
+
+[SAVED] delegation_powers.db
